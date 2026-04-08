@@ -1,0 +1,11 @@
+{
+  "name": "com.binderfluids.scriptableevents",
+  "version": "1.0.0",
+  "displayName": "Scriptable Events",
+  "author": {
+    "name": "Tanner Martin"
+  },
+  "description": "SOAP oriented event system for Unity"
+}
+
+
